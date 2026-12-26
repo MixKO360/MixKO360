@@ -118,11 +118,14 @@ I enjoy experimenting with different technologies and learning how things work b
 
 ## 📈 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MixKO360&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MixKO360&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used programming languages"/>
-</p>
-
+<div align="center">
+  <a href="https://github.com/MixKO360">
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=MixKO360&show_icons=true&theme=dark_github&rank_icon=github&include_all_commits=true" alt="MixKO360 GitHub Stats" />
+  </a>
+  <a href="https://github.com/MixKO360">
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MixKO360&layout=compact&langs_count=6&theme=dark_github" alt="MixKO360 Top Languages" />
+  </a>
+</div>
 ---
 
 ## 🌱 Currently Learning
