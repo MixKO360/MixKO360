@@ -116,18 +116,6 @@ I enjoy experimenting with different technologies and learning how things work b
 
 ---
 
-## 📈 GitHub Statistics
-
-<div align="center">
-  <a href="https://github.com/MixKO360">
-    <img height="180" src="https://github-stats-extended.vercel.app/api?username=MixKO360&show_icons=true&theme=dark_github&rank_icon=github&include_all_commits=true" alt="MixKO360 GitHub Stats" />
-  </a>
-  <a href="https://github.com/MixKO360">
-    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MixKO360&layout=compact&langs_count=6&theme=dark_github" alt="MixKO360 Top Languages" />
-  </a>
-</div>
----
-
 ## 🌱 Currently Learning
 
 - Improving my Java and Python programming skills.
@@ -137,11 +125,6 @@ I enjoy experimenting with different technologies and learning how things work b
 - Learning more about computer systems and IT infrastructure.
 
 ---
-
-<p align="center">
-  <i>"Learning by building. Improving through experimentation."</i>
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,100:123047&height=90&section=footer" width="100%" alt="Footer"/>
 </p>
